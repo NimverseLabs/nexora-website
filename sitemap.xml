@@ -3,4 +3,11 @@
   <url>
     <loc>https://nimverselabs.github.io/nexora-website/</loc>
   </url>
+  <url>
+    <loc>https://nimverselabs.github.io/nexora-website/page-2.html</loc>
+  </url>
+  <url>
+    <loc>https://nimverselabs.github.io/nexora-website/directory-1.html</loc>
+  </url>
+  <!-- Add the remaining 7 pages the same way -->
 </urlset>
